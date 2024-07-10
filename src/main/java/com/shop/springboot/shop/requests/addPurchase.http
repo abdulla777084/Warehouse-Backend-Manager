@@ -1,0 +1,15 @@
+POST https://localhost:8080/shop/addPurchase HTTP/1.1
+Host: localhost:8080
+Content-Type: application/json
+Authorization: Basic YWxla3NleTphbGVrc2V5
+
+{
+  "quantity": "10",
+  "product": {
+    "product_Id": 1
+  },
+  "customer": {
+    "customer_Id": 1
+  }
+
+}

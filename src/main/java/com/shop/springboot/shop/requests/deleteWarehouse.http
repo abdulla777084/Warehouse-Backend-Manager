@@ -1,0 +1,3 @@
+DELETE https://localhost:8080/shop/deleteWarehouse/1 HTTP/1.1
+Host: localhost:8080
+Authorization: Basic YWxla3NleTphbGVrc2V5

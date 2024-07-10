@@ -1,0 +1,11 @@
+POST https://localhost:8080/shop/addWarehouse HTTP/1.1
+Host: localhost:8080
+Content-Type: application/json
+Authorization: Basic YWxla3NleTphbGVrc2V5
+
+
+{
+  "location": "Moscow",
+  "w_status": 1
+}
+

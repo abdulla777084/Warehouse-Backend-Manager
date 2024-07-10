@@ -1,0 +1,15 @@
+PUT https://localhost:8080/shop/updateProduct HTTP/1.1
+Host: localhost:8080
+Content-Type: application/json
+Authorization: Basic YWxla3NleTphbGVrc2V5
+
+{
+  "product_Id": 2,
+  "product_name": "keyboard",
+  "price": 60,
+  "product_quantity": 100,
+  "prod_status": 0,
+  "warehouse": {
+    "warehouse_Id": 3
+  }
+}
