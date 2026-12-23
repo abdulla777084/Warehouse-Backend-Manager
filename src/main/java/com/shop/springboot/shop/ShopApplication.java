@@ -22,8 +22,8 @@ public class ShopApplication {
 	UserDetailsService userDetailsService(){
 		return new InMemoryUserDetailsManager(
 				User.withDefaultPasswordEncoder()
-						.username("aleksey")
-						.password("aleksey")
+						.username("user")
+						.password("change-me")
 						.roles("aleksey")
 						.build()
 		);
